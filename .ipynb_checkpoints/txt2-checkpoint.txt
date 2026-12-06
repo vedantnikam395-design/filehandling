@@ -1,0 +1,1 @@
+In Python, write() is a built-in file object method that writes a specified string or bytes object to a file and returns the total number of characters (or bytes) written.

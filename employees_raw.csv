@@ -1,0 +1,151 @@
+emp_id,full_name,dept,salary,status
+00001,  varun Joshi ,Sales,"70,000",Active
+00002,  Isha Chatterjee ,Finance,,Active
+00003, Kabir Gupta,HR,"1,42,000",inactive
+00004, Nandini sharma,Finance,"74,000", active 
+00005,  suresh iyer ,Finance,,INACTIVE
+00006,Shreya singh,Operations,"1,31,000",inactive
+00007,deepak pillai,Operations,"52,000",active
+00008,Isha Gupta,HR,"1,32,000",INACTIVE
+00009,ananya Mehta,Marketing,"53,000",ACTIVE
+00010,  Riya Gupta ,Finance,"91,000",INACTIVE
+00011,  deepak Patel ,IT,"1,37,000", active 
+00012,swati jain,Marketing,"1,52,000",ACTIVE
+00013,meera Chatterjee,Finance,"1,37,000",ACTIVE
+00014,  karan Kapoor ,IT,"74,000",ACTIVE
+00015, Nandini Menon,Finance,"154,000",active
+00016,Isha Joshi,Sales,"1,22,000",Inactive
+00017,  ananya malhotra ,Marketing,"102,000",ACTIVE
+00018,karan Joshi,Marketing,"85,000",ACTIVE
+00019,Neha Nair,Operations,"1,17,000",Active
+00020,swati Mehta,Sales,"96,000",Active
+00021,rohan Kapoor,Operations,"67,000", inactive 
+00022,  Riya Nair ,Operations,"89,000", active 
+00023,manish Reddy,Sales,"1,50,000", active 
+00024,  rohan iyer ,Operations,"91,000",active
+00025,  rohan pillai ,IT,"1,19,000", active 
+00026,aditya Menon,Marketing,"1,56,000", inactive 
+00027,  Nandini Deshmukh ,IT,"1,25,000", inactive 
+00028,Aarti Patel,IT,,INACTIVE
+00029,  Nandini Joshi ,HR,"70,000",Inactive
+00030,ananya singh,IT,"60,000",active
+00031,varun Chatterjee,HR,"1,59,000",Inactive
+00032,  rajesh Patel ,IT,"102,000", inactive 
+00033,Kavya Deshmukh,Operations,"1,59,000",inactive
+00034,Kabir Patel,Marketing,"47,000", inactive 
+00035,  karan bose ,Operations,,ACTIVE
+00036,  rohan Agarwal ,HR,"98,000",active
+00037,Shreya das,Operations,"1,01,000",INACTIVE
+00038,meera singh,Sales,"53,000",active
+00039,amit Agarwal,IT,"1,64,000",INACTIVE
+00040,rajesh das,HR,"112,000",active
+00041,  Isha Chatterjee ,Marketing,,ACTIVE
+00042,aditya Joshi,HR,"88,000",INACTIVE
+00043,Kabir Menon,Finance,"48,000",Active
+00044, varun Deshmukh,Sales,"1,02,000", inactive 
+00045, Riya Deshmukh,Marketing,"44,000",INACTIVE
+00046,  nikhil Chatterjee ,HR,,INACTIVE
+00047,rajesh Patel,HR,"125,000",Inactive
+00048,Shreya rao,HR,"80,000",Inactive
+00049,arjun Nair,Finance,"98,000",inactive
+00050, ananya Joshi,Finance,"1,52,000", active 
+00051,meera sharma,Sales,"1,06,000",Inactive
+00052,  Isha Chatterjee ,IT,,inactive
+00053,ananya jain,IT,"123,000",INACTIVE
+00054, Pooja Agarwal,Operations,"46,000",Inactive
+00055,arjun bose,Marketing,"85,000",INACTIVE
+00056,Pooja das,Operations,"66,000",inactive
+00057,karan Reddy,Marketing,"67,000", active 
+00058,Pooja Menon,HR,"1,12,000",active
+00059,  Kavya Reddy ,Operations,"1,17,000", inactive 
+00060,Isha verma,Marketing,"56,000",inactive
+00061,karan Menon,HR,"92,000", active 
+00062,  vikram sharma ,Finance,"53,000", inactive 
+00063,Pooja pillai,Finance,"97,000",ACTIVE
+00064,varun sharma,IT,"91,000",ACTIVE
+00065,Nandini bose,IT,"153,000",INACTIVE
+00066,suresh malhotra,Operations,"149,000", inactive 
+00067,amit singh,Sales,"159,000",inactive
+00068,amit das,Sales,"55,000",ACTIVE
+00069, vikram Gupta,HR,,Inactive
+00070, siddharth Chatterjee,Finance,"40,000",Inactive
+00071,divya sharma,Finance,"142,000", active 
+00072,  divya Gupta ,Finance,,INACTIVE
+00073,Isha Menon,Finance,"41,000",Inactive
+00074, nikhil jain,Finance,"1,53,000",inactive
+00075,  rahul iyer ,Sales,"1,32,000",Inactive
+00076,aditya das,IT,"1,24,000",Active
+00077,  suresh pillai ,IT,"86,000",active
+00078,  Shreya rao ,Finance,"90,000", inactive 
+00079, manish singh,Operations,"64,000",ACTIVE
+00080,Kavya Joshi,Operations,"1,31,000", active 
+00081,rohan jain,IT,"112,000",Active
+00082,Nandini jain,Finance,"52,000",INACTIVE
+00083, arjun Deshmukh,Sales,"152,000",Inactive
+00084,ananya bose,Operations,"1,54,000",inactive
+00085, siddharth Gupta,Finance,"153,000",Inactive
+00086,siddharth sharma,Finance,"1,01,000",inactive
+00087, Riya sharma,HR,"160,000", active 
+00088,manish Kapoor,IT,, active 
+00089,  rahul Gupta ,Operations,"1,23,000",INACTIVE
+00090,  Neha malhotra ,Sales,"84,000",INACTIVE
+00091,Sneha Chatterjee,HR,"1,58,000",inactive
+00092,  Sneha verma ,Sales,"38,000",ACTIVE
+00093,aditya Patel,Marketing,"1,60,000",active
+00094,nikhil Reddy,HR,"99,000", inactive 
+00095, Sneha das,Marketing,"73,000",ACTIVE
+00096, Nandini jain,HR,,Inactive
+00097,Shreya Agarwal,Operations,"1,48,000",Inactive
+00098,Kavya jain,Marketing,, active 
+00099,  varun verma ,IT,"79,000",Active
+00100,ananya sharma,Finance,"94,000",inactive
+00101,manish Reddy,Marketing,"102,000", active 
+00102,Pooja Joshi,Sales,"53,000",active
+00103,ananya Reddy,Sales,"154,000",Inactive
+00104,aditya bose,Operations,,Inactive
+00105, tanvi iyer,HR,"40,000",inactive
+00106, nikhil Patel,Operations,"1,06,000",Inactive
+00107,varun Kapoor,Finance,"61,000",ACTIVE
+00108,siddharth Deshmukh,Finance,"44,000", inactive 
+00109,  rohan iyer ,IT,"138,000",active
+00110, Isha Chatterjee,Operations,"162,000",active
+00111,Kabir singh,Finance,"1,59,000", active 
+00112,  manish Nair ,IT,"58,000", active 
+00113, deepak Joshi,HR,"109,000",inactive
+00114,Pooja Kapoor,Operations,"83,000",ACTIVE
+00115,  Aarti das ,Finance,"1,64,000",active
+00116,Kavya Reddy,Marketing,"73,000", inactive 
+00117,  Riya Kapoor ,Operations,"1,31,000",INACTIVE
+00118,Aarti verma,Finance,"1,40,000", inactive 
+00119,manish kulkarni,Marketing,"161,000",ACTIVE
+00120,  karan jain ,IT,"1,47,000", inactive 
+00121,arjun rao,HR,,inactive
+00122,siddharth Agarwal,Sales,"132,000", inactive 
+00123,  Aarti Chatterjee ,IT,"108,000",Active
+00124,Pooja Joshi,IT,"111,000",active
+00125,  siddharth Patel ,Sales,"97,000",Inactive
+00126, nikhil Menon,IT,"132,000", active 
+00127,  divya jain ,Finance,"1,52,000",active
+00128,rajesh malhotra,HR,,INACTIVE
+00129,nikhil Reddy,Sales,"1,12,000",Inactive
+00130,  Aarti Kapoor ,Finance,"110,000",inactive
+00131, arjun Menon,Marketing,"47,000", inactive 
+00132,deepak Reddy,Sales,"83,000",inactive
+00133, Isha Menon,IT,"45,000",inactive
+00134,  Nandini malhotra ,Sales,"58,000",inactive
+00135,  siddharth Deshmukh ,HR,"128,000",inactive
+00136,  deepak Nair ,Finance,"110,000",INACTIVE
+00137, Nandini Joshi,HR,"136,000",INACTIVE
+00138,  rohan kulkarni ,Operations,"129,000",inactive
+00139,nikhil kulkarni,IT,"1,55,000",INACTIVE
+00140,  swati Agarwal ,IT,"153,000",inactive
+00141,  varun Deshmukh ,IT,"112,000",Active
+00142, Sneha Gupta,Finance,"142,000",ACTIVE
+00143,rajesh Deshmukh,Operations,"1,06,000",INACTIVE
+00144,Kabir malhotra,Sales,,INACTIVE
+00145,Riya pillai,HR,"1,51,000", active 
+00146, varun pillai,Sales,"67,000", active 
+00147,  rohan Chatterjee ,HR,"94,000",INACTIVE
+00148,suresh rao,Sales,"72,000",ACTIVE
+00149, Riya singh,IT,"126,000", active 
+00150,  nikhil iyer ,Sales,,Inactive

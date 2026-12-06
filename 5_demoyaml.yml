@@ -1,0 +1,167 @@
+- age: '29'
+  city: New York
+  dept: Finance
+  dob: '1996-08-12'
+  empid: E001
+  empname: John Adams
+  sal: '73400'
+
+- age: '34'
+  city: Los Angeles
+  dept: HR
+  dob: '1991-04-23'
+  empid: E002
+  empname: Sarah Miller
+  sal: '81200'
+
+- age: '41'
+  city: Chicago
+  dept: Engineering
+  dob: '1984-02-11'
+  empid: E003
+  empname: Michael Brown
+  sal: '65400'
+
+- age: '27'
+  city: Houston
+  dept: Marketing
+  dob: '1998-06-04'
+  empid: E004
+  empname: Emily Davis
+  sal: '58900'
+
+- age: '45'
+  city: Phoenix
+  dept: IT
+  dob: '1980-09-19'
+  empid: E005
+  empname: Daniel Wilson
+  sal: '91300'
+
+- age: '31'
+  city: Philadelphia
+  dept: Sales
+  dob: '1994-12-05'
+  empid: E006
+  empname: Ashley Johnson
+  sal: '70200'
+
+- age: '26'
+  city: San Antonio
+  dept: Engineering
+  dob: '1999-03-14'
+  empid: E007
+  empname: Matthew Lee
+  sal: '62300'
+
+- age: '38'
+  city: San Diego
+  dept: Finance
+  dob: '1987-05-22'
+  empid: E008
+  empname: Amanda Taylor
+  sal: '84500'
+
+- age: '25'
+  city: Dallas
+  dept: HR
+  dob: '2000-11-09'
+  empid: E009
+  empname: Ryan Harris
+  sal: '57700'
+
+- age: '33'
+  city: San Jose
+  dept: IT
+  dob: '1992-07-30'
+  empid: E010
+  empname: Olivia Martin
+  sal: '66800'
+
+- age: '36'
+  city: Austin
+  dept: Marketing
+  dob: '1989-10-28'
+  empid: E011
+  empname: Ethan Clark
+  sal: '73900'
+
+- age: '40'
+  city: Jacksonville
+  dept: Sales
+  dob: '1985-01-16'
+  empid: E012
+  empname: Grace Lewis
+  sal: '82100'
+
+- age: '28'
+  city: Fort Worth
+  dept: Engineering
+  dob: '1997-04-02'
+  empid: E013
+  empname: Jacob Young
+  sal: '69300'
+
+- age: '24'
+  city: Columbus
+  dept: Finance
+  dob: '2001-02-08'
+  empid: E014
+  empname: Victoria Hall
+  sal: '55900'
+
+- age: '42'
+  city: Charlotte
+  dept: IT
+  dob: '1983-06-19'
+  empid: E015
+  empname: Noah King
+  sal: '90400'
+
+- age: '30'
+  city: San Francisco
+  dept: Marketing
+  dob: '1995-09-03'
+  empid: E016
+  empname: Chloe Wright
+  sal: '77200'
+
+- age: '27'
+  city: Indianapolis
+  dept: HR
+  dob: '1998-12-14'
+  empid: E017
+  empname: Lucas Scott
+  sal: '61300'
+
+- age: '39'
+  city: Seattle
+  dept: Engineering
+  dob: '1986-03-21'
+  empid: E018
+  empname: Natalie Green
+  sal: '88700'
+
+- age: '23'
+  city: Denver
+  dept: Sales
+  dob: '2002-01-11'
+  empid: E019
+  empname: Andrew Adams
+  sal: '54400'
+
+- age: '34'
+  city: Washington
+  dept: Finance
+  dob: '1991-08-29'
+  empid: E020
+  empname: Sofia Baker
+  sal: '76600'
+
+- age: '32'
+  city: Boston
+  dept: Engineering
+  dob: '1993-05-10'
+  empid: E021
+  empname: Henry Rivera
+  sal: '71800'
